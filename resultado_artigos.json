@@ -1,0 +1,1013 @@
+{
+    "status_mapeados": [
+        "Rejeitado",
+        "Aprovado por IA"
+    ],
+    "total_geral_payload": 249,
+    "categoria_aprovados": {
+        "total": 240,
+        "artigos": [
+            {
+                "id": 249,
+                "title": "Effect of Molasses and Dried Orange Pulp as Sheep Dietary Supplementation on Physico-Chemical, Microbiological and Fatty Acid Profile of Comisana Ewe’s Milk and Cheese"
+            },
+            {
+                "id": 247,
+                "title": "Introdução à Genética e Genômica"
+            },
+            {
+                "id": 245,
+                "title": "Efeitos da Adubação Orgânica na Fertilidade do Solo"
+            },
+            {
+                "id": 244,
+                "title": "Vinasse for sugarcane crop nutrition: accumulation and efficiency in the use of nutrients"
+            },
+            {
+                "id": 243,
+                "title": "Using sugar cane vinasse as a biofertilizer: effects on soil microbial community due to periodical application"
+            },
+            {
+                "id": 242,
+                "title": "Eficácia de um biostimulante produzido com bactérias diazotróficas endofíticas e ácidos húmicos em aumentar a produção de cana-de-açúcar"
+            },
+            {
+                "id": 241,
+                "title": "Erratum to: Suppression of red rot caused by Colletotrichum falcatum on sugarcane plants using plant growth-promoting rhizobacteria"
+            },
+            {
+                "id": 240,
+                "title": "Soil Metagenomics Reveals Effects of Continuous Sugarcane Cropping on the Structure and Functional Pathway of Rhizospheric Microbial Community"
+            },
+            {
+                "id": 239,
+                "title": "Selection of Saccharum spp. rhizobacteria with growth-promoting properties using PCA analysis"
+            },
+            {
+                "id": 238,
+                "title": "Seaweed extract enhances drought resistance in sugarcane via modulating root configuration and soil physicochemical properties"
+            },
+            {
+                "id": 237,
+                "title": "Screening of salt tolerant sugarcane endophytic bacteria with potassium and zinc for their solubilizing and antifungal activity"
+            },
+            {
+                "id": 236,
+                "title": "Seleção de bactérias promotoras de crescimento de plantas isoladas de cana-de-açúcar"
+            },
+            {
+                "id": 235,
+                "title": "STUDIES ON ENDOPHYTIC Burkholderia sp. FROM SUGARCANE AND ITS SCREENING FOR PLANT GROWTH PROMOTING POTENTIAL"
+            },
+            {
+                "id": 233,
+                "title": "Produtividade e qualidade tecnológica da soqueira de cana-de-açúcar submetida à aplicação de biorregulador e fertilizantes líquidos"
+            },
+            {
+                "id": 232,
+                "title": "Plant growth-promoting bacteria isolated from sugarcane improve the survival of micropropagated plants during acclimatisation"
+            },
+            {
+                "id": 231,
+                "title": "Bactérias promotoras de crescimento e adubação nitrogenada no crescimento inicial de cana-de-açúcar proveniente de mudas pré-brotadas"
+            },
+            {
+                "id": 230,
+                "title": "Plant growth promoting rhizobacteria enhance the ratoon productivity of sugarcane"
+            },
+            {
+                "id": 229,
+                "title": "Phosphorus sources enriched with filter cake and microorganisms in the soil microbiota: Phosphorus absorption and sugar cane dry matter production"
+            },
+            {
+                "id": 228,
+                "title": "Phosphorus Solubilizing and IAA Production Activities in Plant Growth Promoting Rhizobacteria from Brazilian Soils Under Sugarcane Cultivation"
+            },
+            {
+                "id": 227,
+                "title": "Phosphorus Sources Combined with Doses of Organic Compost Increased the Population of Soil Microorganisms and P Level in the Soil and Plant and the Dry Matter of Sugarcane"
+            },
+            {
+                "id": 226,
+                "title": "Phosphite effects on sugarcane growth and biochemicals under in vitro osmotic stress"
+            },
+            {
+                "id": 225,
+                "title": "Nitrogen fixation and phytohormone stimulation of sugarcane plant through plant growth promoting diazotrophic Pseudomonas"
+            },
+            {
+                "id": 224,
+                "title": "Microbial population dynamics under fertigation by distillery effluent in sugarcane-ratoon cropping system"
+            },
+            {
+                "id": 223,
+                "title": "Efeitos da Adubação Orgânica na Fertilidade do Solo"
+            },
+            {
+                "id": 222,
+                "title": "Isolation, characterization and inter-relationship of phosphate solubilizing bacteria from the rhizosphere of sugarcane and rice"
+            },
+            {
+                "id": 221,
+                "title": "Isolation, bioprospecting and diversity of salt-tolerant bacteria associated with sugarcane in soils of Pernambuco, Brazil"
+            },
+            {
+                "id": 220,
+                "title": "Isolation and selection of plant growth-promoting bacteria associated with sugarcane"
+            },
+            {
+                "id": 219,
+                "title": "Isolation and optimization of efficient indole acetic acid-producing Staphylococcus edaphicus from Saccharum officinarum rhizosphere with their influence on multiple plant growth-promoting traits"
+            },
+            {
+                "id": 218,
+                "title": "Interaction of phytohormone-producing rhizobia with sugarcane mini-setts and their effect on plant development"
+            },
+            {
+                "id": 217,
+                "title": "Insights into the genome of Methylobacterium sp. NMS14P, a novel bacterium for growth promotion of maize, chili, and sugarcane"
+            },
+            {
+                "id": 216,
+                "title": "Inoculation with five diazotrophs alters nitrogen metabolism during the initial growth of sugarcane varieties with contrasting responses to added nitrogen"
+            },
+            {
+                "id": 215,
+                "title": "Inoculation effects of Nitrospirillum amazonense and biofertilizer in sugarcane"
+            },
+            {
+                "id": 214,
+                "title": "Influence of arbuscular mycorrhizal fungi in sugarcane productivity under semiarid tropical agro ecosystem in India"
+            },
+            {
+                "id": 212,
+                "title": "Influence of INM on sugarcane productivity and soil fertility under Indo-Gangetic plain"
+            },
+            {
+                "id": 210,
+                "title": "Isolation and characterization of Acinetobacter sp. RSC7 isolated from Saccharum officinarum"
+            },
+            {
+                "id": 209,
+                "title": "Impact of soil salinity on diversity and community of sugarcane endophytic plant growth promoting bacteria"
+            },
+            {
+                "id": 208,
+                "title": "Halotolerent Azospirillum lipoferum N-29 As a Biofertilizer for Saline Soils"
+            },
+            {
+                "id": 207,
+                "title": "Genome sequence of Acidomonas methanolica CPK24 isolated from sugarcane with plant growth-promoting traits"
+            },
+            {
+                "id": 206,
+                "title": "Genome Sequences of 15 Klebsiella spp. Isolates from Sugarcane Fields in Colombia’s Cauca Valley"
+            },
+            {
+                "id": 205,
+                "title": "Endophytic bacteria affect sugarcane physiology without changing plant growth"
+            },
+            {
+                "id": 203,
+                "title": "Effects of biofertilizers produced from rocks and organic matter, enriched by diazotrophic bacteria inoculation on growth and yield of sugarcane"
+            },
+            {
+                "id": 202,
+                "title": "Effects of Sugarcane and Soybean Intercropping on the Nitrogen-Fixing Bacterial Community in the Rhizosphere"
+            },
+            {
+                "id": 201,
+                "title": "EFFECT OF ORGANIC AMENDMENTS AND MICROBIAL INOCULANT ON NITROGEN, PHOSPHORUS AND POTASSIUM USE EFFICIENCY OF SUGARCANE UNDER ACID TYPIC HAPLUDAND"
+            },
+            {
+                "id": 200,
+                "title": "Effect of integrated nutrient management on growth, yield, quality and soil health of spring planted sugarcane (Saccharum officinarum) in West Bengal"
+            },
+            {
+                "id": 199,
+                "title": "Effect of Trichoderma inoculated trash, nitrogen level and biofertilizer on performance of sugarcane (Saccharum officinarum) in calcareous soils of Bihar"
+            },
+            {
+                "id": 198,
+                "title": "Effect of NPK fertilizer, biofertilizer containing N fixer and P solubilizer, and green manure of C. juncea on nutrients uptake and growth of sugarcane"
+            },
+            {
+                "id": 197,
+                "title": "Optimizing the YOLOv7-Tiny Model with Multiple Strategies for Citrus Fruit Yield Estimation in Complex Scenarios"
+            },
+            {
+                "id": 196,
+                "title": "Impact of foliar application of growth regulators on fruit splitting, yield and quality of daisy mandarin (Citrus reticulata)"
+            },
+            {
+                "id": 195,
+                "title": "Enhancing citrus fruit yield investigations through flight height optimization with UAV imaging"
+            },
+            {
+                "id": 194,
+                "title": "Positive Changes in Fruit Quality, Leaf Antioxidant Defense System, and Soil Fertility of Beni-Madonna Tangor Citrus (Citrus nanko×C.amakusa) after Field AMF Inoculation"
+            },
+            {
+                "id": 193,
+                "title": "Effects of Harvest Time on the Fruit Quality of Kinnow and Feutrell’s Early Mandarins (Citrus reticulataBlanco)"
+            },
+            {
+                "id": 192,
+                "title": "Effect of foliar feeding on Eureka lemon"
+            },
+            {
+                "id": 191,
+                "title": "Irrigation, Nutrition, and Citrus Fruit Quality"
+            },
+            {
+                "id": 190,
+                "title": "Mycorrhizas in citrus: Beyond soil fertility and plant nutrition"
+            },
+            {
+                "id": 189,
+                "title": "Micronutrients Improve Growth and Development of HLB-Affected Citrus Trees in Florida"
+            },
+            {
+                "id": 187,
+                "title": "Preharvest Foliar Application of Si–Ca-Based Biostimulant Affects Postharvest Quality and Shelf-Life of Clementine Mandarin (Citrus clementinaHort. Ex Tan)"
+            },
+            {
+                "id": 186,
+                "title": "Reducing Macronutrients and Increasing Micronutrient Fertilizers Are Key to Improving the Quality of Pomelo Citrus grandis (L.) Osbeck Cv. “Guanxi”"
+            },
+            {
+                "id": 185,
+                "title": "Influência do ácido cítrico, do extrato de gengibre e do período de armazenamento na qualidade da fruta de laranja (Citrus sinensis L. Osbeck)"
+            },
+            {
+                "id": 184,
+                "title": "Systemic Uptake of Oxytetracycline and Streptomycin in Huanglongbing-Affected Citrus Groves after Foliar Application and Trunk Injection"
+            },
+            {
+                "id": 183,
+                "title": "Biostimulatory Response of Easily Extractable Glomalin-Related Soil Protein on Soil Fertility Mediated Changes in Fruit Quality of Citrus"
+            },
+            {
+                "id": 182,
+                "title": "Field Inoculation of Arbuscular Mycorrhizal Fungi Improves Fruit Quality and Root Physiological Activity of Citrus"
+            },
+            {
+                "id": 181,
+                "title": "Foliar Application of Nano, Chelated, and Conventional Iron Forms Enhanced Growth, Nutritional Status, Fruiting Aspects, and Fruit Quality of Washington Navel Orange Trees (Citrus sinensisL.Osbeck)"
+            },
+            {
+                "id": 180,
+                "title": "Impact of foliar application of growth regulators and micronutrients on yield and quality of acid lime (Citrus aurantifolia Swingle)"
+            },
+            {
+                "id": 179,
+                "title": "The Effect of Foliar Application of Melatonin on Changes in Secondary Metabolite Contents in Two Citrus Species Under Drought Stress Conditions"
+            },
+            {
+                "id": 178,
+                "title": "Illuminating the cells: transient transformation of citrus to study gene functions and organelle activities related to fruit quality"
+            },
+            {
+                "id": 177,
+                "title": "Evaluation of the control effect of SAR inducers against citrus Huanglongbing"
+            },
+            {
+                "id": 176,
+                "title": "Productivity and Fruit Quality of Lime (Citrus aurantifolia L.) as Affected by GA3 and NAA Foliar Spray"
+            },
+            {
+                "id": 175,
+                "title": "Field Evaluation of Chemotherapy on HLB-Affected Citrus Trees With Emphasis on Fruit Yield and Quality"
+            },
+            {
+                "id": 174,
+                "title": "EFFECT OF KAOLIN APPLICATIONS ON FRUIT SUNBURN, YIELD AND FRUIT QUALITY OF BALADY MANDARIN"
+            },
+            {
+                "id": 173,
+                "title": "Fruit Yields Depend on Biomass and Nutrient Accumulations in New Shoots of Citrus Trees"
+            },
+            {
+                "id": 172,
+                "title": "Interactive effect of irrigation schedules and fertigation levels on fruit yield, quality and plant nutrition of Nagpur mandarin (Citrus reticulata)"
+            },
+            {
+                "id": 171,
+                "title": "Effect of Adjuvants on Oxytetracycline Uptake upon Foliar Application in Citrus"
+            },
+            {
+                "id": 170,
+                "title": "Effect Of Foliar Application Of Micronutrient (Zinc And Boron) In Flowering And Fruit Setting Of Mandarin (Citrus Reticulata Blanco) In Dailekh, Nepal"
+            },
+            {
+                "id": 169,
+                "title": "Edible Coatings Formulated with Antifungal GRAS Salts to Control Citrus Anthracnose Caused by Colletotrichum gloeosporioides and Preserve Postharvest Fruit Quality"
+            },
+            {
+                "id": 168,
+                "title": "Efficiency of foliar application of sparingly soluble sources of boron and zinc in citrus"
+            },
+            {
+                "id": 167,
+                "title": "Foliar Feeding of Micronutrients: An Essential Tool to Improve Growth, Yield and Fruit Quality of Sweet Orange (Citrus sinensis (L.) Osbeck) cv. Mosambi under Non-traditional Citrus Growing Track"
+            },
+            {
+                "id": 166,
+                "title": "Symptomatology of Citrus mosaic sadwavirus (CiMV) in Some Citrus Cultivars and Effect of CiMV Infection on Citrus Fruit Quality"
+            },
+            {
+                "id": 165,
+                "title": "CitrusYield: A Dashboard for Mapping Yield and Fruit Quality of Citrus in Precision Agriculture"
+            },
+            {
+                "id": 164,
+                "title": "Single-step genomic prediction of fruit-quality traits using phenotypic records of non-genotyped relatives in citrus"
+            },
+            {
+                "id": 163,
+                "title": "Interaction of Huanglongbing and Foliar Applications of Copper on Water Relations of Citrus sinensis cv. Valencia"
+            },
+            {
+                "id": 162,
+                "title": "Effect of Organic Manures, Biofertilizers and NPK on Vegetative Growth, Yield, Fruit Quality and Soil Fertility of Eureka Lemon Trees (Citrus limon (L.) Burm)"
+            },
+            {
+                "id": 161,
+                "title": "Effect of Foliar Application of Growth Regulators and Micronutrients on Fruit Yield Attributes of Acid Lime (Citrus aurantifolia Swingle)"
+            },
+            {
+                "id": 160,
+                "title": "Effects of foliar applications of nitric oxide and spermidine on chlorophyll fluorescence, photosynthesis and antioxidant enzyme activities of citrus seedlings under salinity stress"
+            },
+            {
+                "id": 159,
+                "title": "Interaction of γ-Fe2O3 nanoparticles with Citrus maxima leaves and the corresponding physiological effects via foliar application"
+            },
+            {
+                "id": 158,
+                "title": "Genome-wide association study and genomic prediction in citrus: Potential of genomics-assisted breeding for fruit quality traits"
+            },
+            {
+                "id": 157,
+                "title": "QTL mapping for fruit quality in Citrus using DArTseq markers"
+            },
+            {
+                "id": 156,
+                "title": "Influence of Foliar Application of Bio-Regulators and Nutrients on the Fruit Quality of Lemon (Citrus limon Burma.) Cv. Pant Lemon-1"
+            },
+            {
+                "id": 155,
+                "title": "Influence of foliar application of polyamines on growth, gas-exchange characteristics, and chlorophyll fluorescence in Bakraii citrus under saline conditions"
+            },
+            {
+                "id": 154,
+                "title": "Influence of Rootstock on Citrus Tree Growth: Effects on Photosynthesis and Carbohydrate Distribution, Plant Size, Yield, Fruit Quality, and Dwarfing Genotypes"
+            },
+            {
+                "id": 153,
+                "title": "A Method for High-Quality Citrus Production Using Drip Fertigation and Plastic Sheet Mulching"
+            },
+            {
+                "id": 152,
+                "title": "Rare Earth Element Transfer from Soil to Navel Orange Pulp (Citrus sinensis Osbeck cv. Newhall) and the Effects on Internal Fruit Quality"
+            },
+            {
+                "id": 151,
+                "title": "Uptake and Distribution of Soil Applied Zinc by Citrus Trees—Addressing Fertilizer Use Efficiency with 68Zn Labeling"
+            },
+            {
+                "id": 150,
+                "title": "Efeitos da Adubação Orgânica na Fertilidade do Solo"
+            },
+            {
+                "id": 149,
+                "title": "Nutrição, Adubação e Produção de Citros"
+            },
+            {
+                "id": 148,
+                "title": "Avanços na nutrição de citros e café"
+            },
+            {
+                "id": 147,
+                "title": "Efeitos da Adubação Orgânica na Fertilidade do Solo"
+            },
+            {
+                "id": 146,
+                "title": "Nutrient Management for High Citrus Fruit Yield in Tropical Soils"
+            },
+            {
+                "id": 145,
+                "title": "Fisiologia da produção de citros"
+            },
+            {
+                "id": 144,
+                "title": "Porta-enxertos para o limão 'Eureka km 47' em Araraquara"
+            },
+            {
+                "id": 143,
+                "title": "Efficiency of foliar application of sparingly soluble sources of boron and zinc in citrus"
+            },
+            {
+                "id": 142,
+                "title": "Efeitos da Adubação Orgânica na Produção de Laranja"
+            },
+            {
+                "id": 141,
+                "title": "Efectos bioestimulantes del aluminio en crecimiento y metabolismo de caña de azúcar in vitro"
+            },
+            {
+                "id": 140,
+                "title": "Diversity of plant growth-promoting bacteria associated with sugarcane"
+            },
+            {
+                "id": 139,
+                "title": "Differential Protein Expression Analysis of Two Sugarcane Varieties in Response to Diazotrophic Plant Growth-Promoting Endophyte Enterobacter roggenkampii ED5"
+            },
+            {
+                "id": 138,
+                "title": "Diazotrophic associations in sugarcane cultivation in South India"
+            },
+            {
+                "id": 137,
+                "title": "Compost como fuente de rizobacterias para estimular el crecimiento de plantas micropropagadas de caña de azúcar"
+            },
+            {
+                "id": 136,
+                "title": "Comparative transcriptome analysis of two sugarcane varieties in response to diazotrophic plant growth promoting endophyte Enterobacter roggenkampii ED5"
+            },
+            {
+                "id": 135,
+                "title": "Comparative Metagenomics Reveals Microbial Signatures of Sugarcane Phyllosphere in Organic Management"
+            },
+            {
+                "id": 134,
+                "title": "Co-addição de substâncias húmicas e ácidos húmicos com ureia melhora a eficiência do uso de nitrogênio em cana-de-açúcar"
+            },
+            {
+                "id": 133,
+                "title": "Can zeolites be used in sugarcane cropping systems to help reduce nitrogen losses into the Australian Great Barrier Reef?"
+            },
+            {
+                "id": 132,
+                "title": "伯克霍尔德菌通过改善生理适应性及调节铝响应基因的表达增强甘蔗对铝胁迫的耐受性"
+            },
+            {
+                "id": 131,
+                "title": "Biofertilizer formulation from Azotobacter and Azospirillum regional isolates and its effect on sugar cane (Saccharum officinarum) in greenhouse"
+            },
+            {
+                "id": 130,
+                "title": "Application of biostimulant consortium to increase the growth of sugarcane (Var. Cenning) in a dry land"
+            },
+            {
+                "id": 129,
+                "title": "Ameliorating drought stress in sugarcane (Saccharum spp.) using biostimulants"
+            },
+            {
+                "id": 128,
+                "title": "Adaptation of Bacillus licheniformis to Molasses for Improved Production of a Biofertilizer Strain"
+            },
+            {
+                "id": 71,
+                "title": "USO DE SUBPRODUTOS DE CARVÃO VEGETAL NA FORMAÇÃO DO PORTA-ENXERTO LIMOEIRO ‘CRAVO’ EM AMBIENTE PROTEGIDO"
+            },
+            {
+                "id": 72,
+                "title": "CARACTERÍSTICAS FÍSICAS DE SUBSTRATOS PARA A PRODUÇÃO DE MUDAS CÍTRICAS SOB TELADO"
+            },
+            {
+                "id": 73,
+                "title": "INFLUÊNCIA DO EXTRATO PIROLENHOSO NA CALDA DE PULVERIZAÇÃO SOBRE O TEOR FOLIAR DE NUTRIENTES EM LIMOEIRO ‘CRAVO’"
+            },
+            {
+                "id": 74,
+                "title": "Citrus fruit yield response to nitrogen and potassium fertilization depends on nutrient-water management system"
+            },
+            {
+                "id": 75,
+                "title": "Sweet orange trees grafted on selected rootstocks fertilized with nitrogen, phosphorus and potassium"
+            },
+            {
+                "id": 76,
+                "title": "SUPERFÍCIES DE RESPOSTA DO TANGOR ‘MURCOTT’ À FERTILIZAÇÃO COM N, P E K1"
+            },
+            {
+                "id": 77,
+                "title": "NITROGÊNIO E POTÁSSIO AFETAM A NITROGÊNIO E POTÁSSIO AFETAM A PRODUÇÃO E A QUALIDADE DE LARANJAS"
+            },
+            {
+                "id": 78,
+                "title": "Response of Young Citrus Trees on Selected Rootstocks to Nitrogen, Phosphorus, and Potassium Fertilization"
+            },
+            {
+                "id": 79,
+                "title": "No. 18: Fruteiras Tropicais do Brasil: Citrus (ingles)"
+            },
+            {
+                "id": 80,
+                "title": "NITROGÊNIO E ENXOFRE NA CULTURA DOS CITROS"
+            },
+            {
+                "id": 81,
+                "title": "DISPONIBILIDADE DE BORO EM SUBSTRATO PARA PRODUÇÃO DE PORTA-ENXERTOS DE CITROS EM FASE DE SEMENTEIRA"
+            },
+            {
+                "id": 82,
+                "title": "Citros"
+            },
+            {
+                "id": 83,
+                "title": "CITROS:  MANEJO DA FERTILIDADE  DO SOLO PARA ALTA PRODUTIVIDADE"
+            },
+            {
+                "id": 84,
+                "title": "Uso de elicitores para defesa em plantas cítricas"
+            },
+            {
+                "id": 85,
+                "title": "MORTE SÚBITA DOS CITROS: UMA NOVA DOENÇA NA CITRICULTURA BRASILEIRA"
+            },
+            {
+                "id": 86,
+                "title": "Citrus Sudden Death: A New Citrus Disease in Brazil"
+            },
+            {
+                "id": 87,
+                "title": "Yield Mapping , soil fertility, and tree gaps in an orange orchard"
+            },
+            {
+                "id": 88,
+                "title": "Anatomical and Physiological Responses of Citrus Trees to Varying Boron Availability Are Dependent on Rootstock"
+            },
+            {
+                "id": 89,
+                "title": "Traits Driving Tolerance to Atmospheric Fluoride Pollution in Tree Crops"
+            },
+            {
+                "id": 90,
+                "title": "SOIL NUTRIENT AVAILABILITY AND ITS IMPACT ON FRUIT QUALITY OF TAHITI ACID LIME"
+            },
+            {
+                "id": 91,
+                "title": "NITROGÊNIO E COBRE NA PRODUÇÃO DE MUDAS DE CITROS EM DIFERENTES PORTA-ENXERTOS"
+            },
+            {
+                "id": 92,
+                "title": "Manejo de boro na citricultura"
+            },
+            {
+                "id": 93,
+                "title": "Nutrient Management for High Citrus Fruit Yield in Tropical Soils"
+            },
+            {
+                "id": 94,
+                "title": "Dignose foliar na cultura do citrus"
+            },
+            {
+                "id": 95,
+                "title": "ADUBAÇÃO FOSFATADA EM POMARES DE CITROS: AVANÇOS DA PESQUISA"
+            },
+            {
+                "id": 96,
+                "title": "Boletim 200: instruções agrícolas para as principais culturas econômicas"
+            },
+            {
+                "id": 97,
+                "title": "Nutrição de plantas cítricas"
+            },
+            {
+                "id": 98,
+                "title": "Soil boron fertilization: the role of nutrient sources and rootstocks in citrus production"
+            },
+            {
+                "id": 99,
+                "title": "Fundecitrus e IAC recomendam uso racional do cobre para controle do cancro cítrico controle do cancro cítrico"
+            },
+            {
+                "id": 100,
+                "title": "AVANÇOS NA NUTRIÇÃO DE CITROS E CAFÉ"
+            },
+            {
+                "id": 101,
+                "title": "The role of the International Society of Citriculture on the world citrus industry"
+            },
+            {
+                "id": 102,
+                "title": "Nutrição dos Citrus otimiza a qualidade dos frutos"
+            },
+            {
+                "id": 103,
+                "title": "OS BENEFÍCIOS E OS DANOS DO COBRE NA PRODUÇÃO DAS FRUTEIRAS"
+            },
+            {
+                "id": 104,
+                "title": "Reciprocal effects of huanglongbing infection and nutritional status of citrus trees: a review"
+            },
+            {
+                "id": 105,
+                "title": "O Centro Avançado de Pesquisa e Desenvolvimento de Citricultura \"Sylvio Moreira\" na Pauta de um dos Maiores Negócios do Estado de São Paulo"
+            },
+            {
+                "id": 106,
+                "title": "Como buscar economia no uso de fertilizantes"
+            },
+            {
+                "id": 107,
+                "title": "Economicidade da adubação dos pomares de citros em tempo de alta dos preços fertilizantes"
+            },
+            {
+                "id": 108,
+                "title": "A CONTRIBUIÇÃO DO Centro de Citricultura Sylvio Moreira (IAC) NA CADEIA DE PRODUÇÃO DE CITROS"
+            },
+            {
+                "id": 109,
+                "title": "Biochemical and anatomical aspects of copper deficiency induced by high nitrogen supply in Citrus"
+            },
+            {
+                "id": 110,
+                "title": "Colaboração entre os atores da cadeia de produção e consumo para o desenvolvimento sustentável da citricultura"
+            },
+            {
+                "id": 111,
+                "title": "Atmospheric Absorption of Fluoride by Cultivated Species. Leaf Structural Changes and Plant Growth"
+            },
+            {
+                "id": 112,
+                "title": "Fluoride Exposure Compromises Gas Exchange of Plants"
+            },
+            {
+                "id": 113,
+                "title": "Levantamento de micronutrientes no cinturão citrícola brasileiro"
+            },
+            {
+                "id": 114,
+                "title": "Boletim 100: recomendações de adubação e calagem para o estado de São Paulo"
+            },
+            {
+                "id": 115,
+                "title": "Manejo de fertirrigação e seus impactos na sanidade das plantas cítricas"
+            },
+            {
+                "id": 117,
+                "title": "Efeito de várias aminoácidos na regeneração de brotos de cana-de-açúcar (Saccharum officinarum L.)"
+            },
+            {
+                "id": 119,
+                "title": "Influence of INM on sugarcane productivity and soil fertility under Indo-Gangetic plain"
+            },
+            {
+                "id": 120,
+                "title": "Influence of INM on sugarcane productivity and soil fertility under Indo-Gangetic plain"
+            },
+            {
+                "id": 121,
+                "title": "Physiology and dinitrogen fixation of A cetobacter diazotrophicus"
+            },
+            {
+                "id": 122,
+                "title": "Sugarcane Talc Formulated. Fluorescent Pseudomonads for Sugarcane Red Rot Suppression and Enhanced Yield Under Field Conditions"
+            },
+            {
+                "id": 123,
+                "title": "Response of Sugarcane Varieties to Application of Nitrogen Fixing Bacteria under Different Nitrogen Levels"
+            },
+            {
+                "id": 124,
+                "title": "PROMOÇÃO DE ENRAIZAMENTO DE MICROTOLETES DE CANA-DE-AÇÚCAR PELO USO CONJUNTO DE SUBSTÂNCIAS HÚMICAS E BACTÉRIAS DIAZOTRÓFICAS ENDOFÍTICAS"
+            },
+            {
+                "id": 1,
+                "title": "Nitrogen and Irrigation Management Practices to Improve Nitrogen Uptake Efficiency and Minimize Leaching Losses"
+            },
+            {
+                "id": 2,
+                "title": "No-Tillage and High-Density Planting for Tahiti Acid Lime Grafted Onto Flying Dragon Trifoliate Orange"
+            },
+            {
+                "id": 3,
+                "title": "Particle films improve photosynthesis of citrus trees under excess irradiance by reducing leaf temperature"
+            },
+            {
+                "id": 4,
+                "title": "Acta Horticulturae"
+            },
+            {
+                "id": 5,
+                "title": "Fruit yield of Valencia sweet orange fertilized with different N sources and the loss of applied N"
+            },
+            {
+                "id": 6,
+                "title": "Efeito do KN03 nos teores de macronutrientes na matéria seca total de porta-enxertos cítricos produzidos em bandejas"
+            },
+            {
+                "id": 7,
+                "title": "MÉTODOS PARA IDENTIFICAÇÃO E CONTRÔLE DA TRISTEZA DOS CITROS"
+            },
+            {
+                "id": 8,
+                "title": "Classics of the Brazilian Citrus Industry Presentation"
+            },
+            {
+                "id": 9,
+                "title": "Numerical Modeling to Study the Fate of Nitrogen in Cropping Systems and Best Management Case Studies"
+            },
+            {
+                "id": 10,
+                "title": "Responses of calcium-supplied Murcott IAC 221 tangor plants to Alternaria alternata infection"
+            },
+            {
+                "id": 11,
+                "title": "SELEÇÃO DE VARIEDADES DE LARANJA QUANTO À QUALIDADE DO FRUTO E PERÍODO DE MATURAÇÃO"
+            },
+            {
+                "id": 12,
+                "title": "Optimization of the nitrate reductase activity assay for citrus trees"
+            },
+            {
+                "id": 13,
+                "title": "Nitrogen use efficiency in lemon and orange trees: a growth and resources allocation analysis"
+            },
+            {
+                "id": 14,
+                "title": "Biomass partitioning and photosynthesis in the quest for nitrogen- use efficiency for citrus tree species"
+            },
+            {
+                "id": 15,
+                "title": "Potential climate change impacts on citrus water requirement across major producing areas in the world"
+            },
+            {
+                "id": 16,
+                "title": "Acúmulo de nutrientes e destino do nitrogênio (15N) aplicado em pomar jovem de laranjeira"
+            },
+            {
+                "id": 17,
+                "title": "Boron uptake and distribution in field grown citrus trees"
+            },
+            {
+                "id": 18,
+                "title": "Absorption of 15NH3 volatilized from urea by Citrus trees"
+            },
+            {
+                "id": 19,
+                "title": "Avanços do uso de magnésio na citricultura"
+            },
+            {
+                "id": 20,
+                "title": "Towards soil management with Zn and Mn: estimates of fertilisation efficacy of Citrus trees"
+            },
+            {
+                "id": 21,
+                "title": "Boron modulates the plasma membrane H+ -ATPase activity affecting nutrient uptake of Citrus trees"
+            },
+            {
+                "id": 22,
+                "title": "PORTA-ENXERTOS PARA O LIMÃO ‘EUREKA KM 47’ EM ARARAQUARA"
+            },
+            {
+                "id": 23,
+                "title": "COMPORTAMENTO DE CATORZE PORTA-ENXERTOS PARA O LIMÃO EUREKA KM 47 NA REGIÃO DE ARARAQUARA-SP"
+            },
+            {
+                "id": 24,
+                "title": "The possible role of extra magnesium and nitrogen supply to alleviate stress caused by high irradiation and temperature in lemon trees"
+            },
+            {
+                "id": 25,
+                "title": "Zinc fertilizers for Citrus production: assessing nutriente supply via fertigation or foliar application"
+            },
+            {
+                "id": 26,
+                "title": "COMPORTAMENTO DE 16 PORTA-ENXERTOS PARA O TANGOR MURCOTT NA REGIÃO DE ITIRAPINA-SP"
+            },
+            {
+                "id": 27,
+                "title": "Características adsortivas de solos e o suprimento de zinco e manganês para os citros"
+            },
+            {
+                "id": 28,
+                "title": "Use of sparingly soluble micronutrients sources for citrus production"
+            },
+            {
+                "id": 29,
+                "title": "Characterization and use efficiency of sparingly soluble fertilizer of boron and zinc for foliar application in coffee plants"
+            },
+            {
+                "id": 30,
+                "title": "Efficiency of foliar application of sparingly soluble sources of boron and zinc in citrus"
+            },
+            {
+                "id": 31,
+                "title": "Glyphosate excessive use chronically disrupts the shikimate pathway and can affect photosynthesis and yield in citrus trees"
+            },
+            {
+                "id": 32,
+                "title": "AVALIAÇÃO DE CURVAS DE MATURAÇÃO DE LARANJAS POR ANÁLISE DE AGRUPAMENTO"
+            },
+            {
+                "id": 33,
+                "title": "Calagem e adubação dos citros"
+            },
+            {
+                "id": 34,
+                "title": "PERDAS POR VOLATILIZAÇÃO DO NITROGÊNIO FERTILIZANTE APLICADO EM POMARES DE CITROS"
+            },
+            {
+                "id": 35,
+                "title": "Biomass Distribution and Nitrogen-15 Partitioning in Citrus Trees on a Sandy Entisol"
+            },
+            {
+                "id": 36,
+                "title": "Nitrogen Volatilization And Mineralization In A Sandy Entisol Of Florida Under Citrus"
+            },
+            {
+                "id": 37,
+                "title": "NUTRIENT CONTENT OF BIOMASS COMPONENTS OF HAMLIN SWEET ORANGE TREES"
+            },
+            {
+                "id": 38,
+                "title": "Uptake and Distribution of Soil Applied Zinc by Citrus Trees—Addressing Fertilizer Use Efficiency with 68Zn Labeling"
+            },
+            {
+                "id": 39,
+                "title": "Citrus rootstocks regulate the nutritional status and antioxidant system of trees under copper stress"
+            },
+            {
+                "id": 40,
+                "title": "Copper in Citrus production: required but avoided"
+            },
+            {
+                "id": 41,
+                "title": "Revisiting nutrient management for Citrus production: to what extent does molybdenum affect nitrogen assimilation of trees?"
+            },
+            {
+                "id": 42,
+                "title": "Copper excess reduces nitrate uptake by Arabidopsis roots with specific effects on gene expression"
+            },
+            {
+                "id": 43,
+                "title": "Photosynthesis is differently regulated during and after copper-induced nutritional stress in citrus trees"
+            },
+            {
+                "id": 44,
+                "title": "Copper supply and fruit yield of young Citrus trees: fertiliser sources and application methods"
+            },
+            {
+                "id": 45,
+                "title": "Mechanisms of copper stress alleviation in Citrus trees after metal uptake by leaves or roots"
+            },
+            {
+                "id": 46,
+                "title": "Oxidative stress induced by Cu nutritional disorders in Citrus depends on nitrogen and calcium availability"
+            },
+            {
+                "id": 47,
+                "title": "Manejo de la fertilidad del suelo para citricos de alto rendimiento"
+            },
+            {
+                "id": 48,
+                "title": "The plant ionome revisited by the nutrient balance concept"
+            },
+            {
+                "id": 49,
+                "title": "Scanning electron microscopy of leaf and petal cuts of citrus trees fertigated with two nitrogen sources"
+            },
+            {
+                "id": 50,
+                "title": "Phosphorus and potassium soil test and nitrogen leaf analysis as a base for citrus fertilization"
+            },
+            {
+                "id": 51,
+                "title": "Lemon yield and fruit quality affected by NPK fertilization"
+            },
+            {
+                "id": 52,
+                "title": "Fertilização com boro e zinco no solo em complementação à aplicação via foliar em laranjeira Pêra"
+            },
+            {
+                "id": 53,
+                "title": "Fruit yield and quality of sweet oranges affected by nitrogen, phosphorus and potassium fertilization in tropical soils"
+            },
+            {
+                "id": 54,
+                "title": "Citros"
+            },
+            {
+                "id": 55,
+                "title": "Sources and rates of potessium for sweet orange production"
+            },
+            {
+                "id": 56,
+                "title": "Nitrogen-fertilizer forms affect the nitrogen-use efficiency in fertigated citrus groves"
+            },
+            {
+                "id": 57,
+                "title": "Compositional meta-analysis of Citrus varieties in the state of São Paulo, Brazil"
+            },
+            {
+                "id": 58,
+                "title": "Meta-analysis in the Selection of Groups in Varieties of Citrus"
+            },
+            {
+                "id": 59,
+                "title": "LEAF NUTRIENT CONTENTS OF RANGPUR LIME ROOTSTOCK AS AFECTED BY N, P, K, Ca AND S FERTILIZATION"
+            },
+            {
+                "id": 60,
+                "title": "Crescimento inicial e estado nutricional da laranjeira 'Valência' sobre porta-enxertos múltiplos de limoeiro 'Cravo' e citrumeleiro 'Swingle'DAVES WILLIAN SETIN; SÉRGIO ALVES DE CARVALHO; DIRCEU DE MATTOS JÚNIOR"
+            },
+            {
+                "id": 61,
+                "title": "Following the effects of micronutrient supply in HLB-infected trees: plant responses and ‘Candidatus Liberibacter asiaticus’ acquisition by the Asian citrus psyllid"
+            },
+            {
+                "id": 62,
+                "title": "Effects of Deficit Irrigation and Huanglongbing on Sweet Orange Trees"
+            },
+            {
+                "id": 63,
+                "title": "Site‐Specific Nutrient Diagnosis of Orange Groves"
+            },
+            {
+                "id": 64,
+                "title": "Plant growth, leaf photosynthesis, and nutrient-use efficiency of citrus rootstocks decrease with phosphite supply"
+            },
+            {
+                "id": 65,
+                "title": "Contribution of phosphorus (32P) absorption and remobilization for citrus growth"
+            },
+            {
+                "id": 66,
+                "title": "Eficiência de Absorção e Utilização de Fósforo em Porta-Enxertos Cítricos"
+            },
+            {
+                "id": 67,
+                "title": "Phosphorus availability and rootstock affect copper-induced damage to the root ultra-structure of Citrus"
+            },
+            {
+                "id": 68,
+                "title": "Disponibilidade de fósforo e eficiência de uso de nutrientes pelos citros"
+            },
+            {
+                "id": 69,
+                "title": "Phosphorus Uptake by Young Citrus Trees in Low-P Soil Depends on Rootstock Varieties and Nutrient Management"
+            },
+            {
+                "id": 70,
+                "title": "Anatomical and ultrastructural damage to citrus leaves from phosphite spray depends on phosphorus supply to roots"
+            },
+            {
+                "id": 125,
+                "title": "Advances in Nitrogen Fertigation of Citrus"
+            },
+            {
+                "id": 126,
+                "title": "Implication of Urochloa spp. Intercropping and Conservation Agriculture on Soil Microbiological Quality and Yield of Tahiti Acid Lime in Long Term Orchard Experiment"
+            },
+            {
+                "id": 127,
+                "title": "Efeitos da Adubação Orgânica na Produção de Laranja"
+            }
+        ]
+    },
+    "categoria_rejeitados": {
+        "total": 9,
+        "artigos": [
+            {
+                "id": 248,
+                "title": "O Guia Definitivo da Citricultura Subaquática"
+            },
+            {
+                "id": 246,
+                "title": "Manual SAGe – Versão 1.2.2"
+            },
+            {
+                "id": 234,
+                "title": "Productivity, quality and soil fertility of sugarcane (Saccharum spp complex hybrid) plant and ratoon grown under organic and conventional farming system"
+            },
+            {
+                "id": 213,
+                "title": "Influence of Spirulina Extract on Physiological, Qualitative, and Productive Traits of Four Sugarcane Genotypes"
+            },
+            {
+                "id": 211,
+                "title": "Identification of integrated nutrient managemen_bioinsumos"
+            },
+            {
+                "id": 204,
+                "title": "Effect of Arbuscular Mycorrhizal Fungi Inoculation with Rock Phosphate on Sugarcane Growth and Productivity"
+            },
+            {
+                "id": 188,
+                "title": "Zinc fertilizers for Citrus production: assessing nutrient supply via fertigation or foliar application"
+            },
+            {
+                "id": 116,
+                "title": ""
+            },
+            {
+                "id": 118,
+                "title": "N/A"
+            }
+        ]
+    }
+}

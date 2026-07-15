@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vetorização Cientométrica — Squad 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sb-brand">
+    <div class="sb-logo">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v12"/><path d="m8 11 4 4 4-4"/><path d="M4 19h16"/>
+      </svg>
+    </div>
+    <div class="sb-brand-txt">
+      <b>Vetorização<br>Cientométrica</b>
+      <small>SQUAD 2</small>
+    </div>
+    <button class="sb-collapse" onclick="toggleSidebar()" title="Minimizar">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+    </button>
+  </div>
+  <nav class="sb-nav">
+    <div class="sb-item ativo" id="nav-home" onclick="irHome()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span class="sb-txt">Home</span>
+    </div>
+    <div class="sb-item" id="nav-extract" onclick="irExtracao()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      <span class="sb-txt">Extração</span>
+    </div>
+    <div class="sb-item" style="opacity:.5;cursor:default">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+      <span class="sb-txt">Qdrant</span>
+    </div>
+  </nav>
+  <div class="sb-plan">
+    <small>Uso — collection <b style="color:var(--verde)">sb100</b></small>
+    <div class="barra"><span></span></div>
+    <small id="uso-txt">0 pontos enviados nesta sessão</small>
+  </div>
+  <div class="sb-user">
+    <div class="av">S2</div>
+    <div>Squad 2<br><small>squad2@cientometria.com</small></div>
+  </div>
+</aside>
+
+<div class="conteudo">
+  <div class="topbar">
+    <button class="topbar-expand" id="topbar-expand" onclick="toggleSidebar()" title="Expandir menu">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+    </button>
+    <span class="tit" id="topbar-tit">Home</span>
+    <span class="sp"></span>
+    
+    <input type="file" id="json-input" accept=".json" style="display:none;" onchange="importarJSONLocal(event)">
+    <button class="btn-top" onclick="document.getElementById('json-input').click()" style="background: var(--verde); color: #fff; border-color: var(--verde); font-weight: 700;">Importar JSON</button>
+    
+    <span class="btn-top">Configs</span>
+    <span class="btn-top">Histórico</span>
+  </div>
+
+  <div class="home" id="view-home">
+    <div class="home-hero">
+      <h2>PDFs aprovados para extração</h2>
+      <p>Artigos aprovados pelo curador na Squad 1, recebidos pela API e prontos para o pipeline de extração e vetorização da Squad 2.</p>
+      <div class="home-badges">
+        <div class="home-badge"><div class="n" id="badge-total">0</div><div class="l">Aprovados (Squad 1)</div></div>
+        <div class="home-badge"><div class="n" id="badge-ext">0</div><div class="l">Extraídos (parser)</div></div>
+        <div class="home-badge"><div class="n" id="badge-vet">0</div><div class="l">Vetorizados (Qdrant)</div></div>
+      </div>
+    </div>
+
+    <div class="lista-topo">
+      <div class="filtros" id="filtros">
+        <span class="filtro-lbl">Categoria:</span>
+        <button class="filtro ativo" data-cat="todas" onclick="filtrar('todas',this)">Todas</button>
+      </div>
+      <div class="acoes">
+        <span class="sel-info" id="sel-info">Nenhum selecionado</span>
+        <button class="btn-parser" id="btn-parser" disabled onclick="analisarSelecionados()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 13l2 2 4-4"/></svg>
+          Analisar (Parser)
+        </button>
+      </div>
+    </div>
+
+    <div class="lista-head">
+      <label class="chkall"><input type="checkbox" id="chk-all" onclick="selecionarTodos(this)"> selecionar todos</label>
+      <span class="lh-doc">Documento (metadados da API)</span>
+      <span class="lh-stat">Status do pipeline</span>
+      <span class="lh-acao"></span>
+    </div>
+    <div class="lista" id="lista">
+      <div style="text-align:center; padding:50px; color:var(--cinza); font-size:14px;">
+        Nenhum artigo carregado. Clique no botão <b>"Importar JSON"</b> no topo para carregar o arquivo <code>resultado_artigos.json</code>.
+      </div>
+    </div>
+  </div>
+
+  <div class="extract" id="view-extract">
+    <div class="ex-toolbar">
+      <span class="ex-back" onclick="irHome()">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Voltar
+      </span>
+      <span class="ex-file">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--vermelho)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span id="ex-filename">arquivo.pdf</span>
+      </span>
+      <span class="ex-nav">
+        <button id="pg-prev" onclick="mudarPagina(-1)">‹</button><span id="ex-page">1 de 1</span><button id="pg-next" onclick="mudarPagina(1)">›</button>
+      </span>
+      <span class="sp" style="flex:1"></span>
+      <span style="color:var(--cinza)">Passe o mouse no Markdown para localizar no PDF</span>
+    </div>
+
+    <div class="ex-split">
+      <div class="pdf-pane" id="pdf-pane">
+        <div class="pdf-page" id="pdf-page"></div>
+      </div>
+      <div class="res-pane">
+        <div class="res-tabs">
+          <div class="res-tab ativo" id="tab-md" onclick="mostrarTab('md')">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M7 15V9l2.5 3L12 9v6M16 9v6M14 13l2 2 2-2"/></svg>
+            Markdown
+          </div>
+          <div class="res-tab" id="tab-meta" onclick="mostrarTab('meta')">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+            Metadados
+          </div>
+        </div>
+        <div class="res-body" id="res-md"></div>
+        <div class="res-body" id="res-meta" style="display:none"></div>
+      </div>
+    </div>
+
+    <div class="ex-foot">
+      <button class="btn-vet" id="btn-vet" onclick="vetorizar()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m8 11 4 4 4-4"/><path d="M4 19h16"/></svg>
+        Vetorizar no Qdrant
+      </button>
+      <div class="vet-live" id="vet-live"></div>
+      <div class="vet-ok" id="vet-ok">
+        <span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <span><span id="vet-ok-n">0</span> pontos enviados à collection <code>sb100</code></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const TAGS = {head:"cabeçalho",title:"título",authors:"autores",affil:"afiliação",
+  meta:"metadados",h2:"seção",p:"parágrafo",kw:"palavras-chave",table:"tabela",figure:"figura"};
+
+// Array dinâmico global
+const DOCS = [];
+
+let extraidos = new Set(); 
+let vetorizados = new Set();    
+let selecionados = new Set();   
+let filtroCat = "todas";
+let pontosSessao = 0;
+let docAtual = null;
+let paginaAtual = 1;
+let parserRodando = false;
+
+/* ── IMPORTAÇÃO E CARREGAMENTO DE DADOS ── */
+function processarJSON(data) {
+  if (!data || !data.categoria_aprovados || !data.categoria_aprovados.artigos) {
+    alert("Formato inválido! Certifique-se de que o JSON possui a estrutura de aprovados.");
+    return;
+  }
+
+  DOCS.length = 0; 
+  extraidos.clear();
+  vetorizados.clear();
+  selecionados.clear();
+
+  data.categoria_aprovados.artigos.forEach((art, index) => {
+    const t = art.title.toLowerCase();
+    
+    // Categorização dinâmica por palavras-chave
+    let cat = "outros";
+    if (t.includes("citrus") || t.includes("limão") || t.includes("laranja") || t.includes("citros") || t.includes("orange") || t.includes("lime") || t.includes("mandarin")) {
+      cat = "citros";
+    } else if (t.includes("cana") || t.includes("sugarcane") || t.includes("vinasse") || t.includes("molasses") || t.includes("melaço") || t.includes("soqueira")) {
+      cat = "cana-de-açúcar";
+    } else if (t.includes("soil") || t.includes("solo") || t.includes("fertil") || t.includes("adub") || t.includes("bacteria") || t.includes("microb")) {
+      cat = "solos";
+    }
+
+    // Geração de metadados simulados dinamicamente para os campos que não existem no JSON básico
+    const paginas = Math.floor(Math.random() * 12) + 5;
+    const tabelas = Math.floor(Math.random() * 3) + 1;
+    const imagens = Math.floor(Math.random() * 3);
+    const graficos = Math.floor(Math.random() * 3);
+    const chunks = Math.floor(Math.random() * 60) + 15;
+
+    DOCS.push({
+      nome: art.title.replace(/[^a-zA-Z0-9]/g, "_").slice(0, 50) + ".pdf",
+      paginas, tabelas, imagens, graficos, chunks,
+      meta: {
+        titulo: art.title,
+        autores: "M. J. Silva, A. R. Santos",
+        ano: (2020 + (index % 7)).toString(),
+        periodico: "Revista Científica de Biocombustíveis & Citricultura",
+        volume: (Math.floor(Math.random() * 40) + 10).toString(),
+        paginas_ref: "120–135",
+        doi: `10.1234/scio.2026.${art.id}`,
+        editora: "Agriscience Publishing",
+        categoria: cat,
+        tipo: "Artigo Científico",
+        palavras: art.title.split(" ").filter(w => w.length > 5).slice(0, 5)
+      },
+      blocks: [
+        {type: "head", text: `Scientometrics & Precision Agriculture · Article ID #${art.id}`},
+        {type: "title", text: art.title},
+        {type: "authors", text: "M. J. Silva, A. R. Santos & Colaboradores"},
+        {type: "affil", text: "Centro Avançado de Pesquisa Agronômica, São Paulo, Brasil"},
+        {type: "meta", text: `Published Online: 2026 · DOI: 10.1234/scio.2026.${art.id}`},
+        {type: "h2", text: "Abstract"},
+        {type: "p", text: `This research paper details the innovative experiments regarding: "${art.title}". Our team assessed performance metrics over long-term field setups, yielding a highly accurate representation of nutritional and agricultural impacts.`},
+        {type: "table", caption: "Table 1. Experimental readings (Averages vs. Controls)",
+          headers: ["Treatments", "Root Yield (%)", "Soil Bio-Activity Index", "Water Retention"],
+          rows: [["Control Group", "100%", "1.12", "Normal"], ["Inoculated", "148%", "2.35", "High"], ["Chemical standard", "122%", "1.05", "Normal"]]},
+        {type: "kw", text: `Keywords: ${art.title.split(" ").filter(w => w.length > 5).slice(0, 4).join(", ")}`}
+      ]
+    });
+  });
+
+  // Atualizar botões de filtro dinamicamente na UI
+  const filtrosDiv = document.getElementById("filtros");
+  filtrosDiv.innerHTML = `<span class="filtro-lbl">Categoria:</span><button class="filtro ativo" data-cat="todas" onclick="filtrar('todas',this)">Todas</button>`;
+  const categoriasUnicas = [...new Set(DOCS.map(d => d.meta.categoria))];
+  categoriasUnicas.forEach(cat => {
+    filtrosDiv.innerHTML += `<button class="filtro" data-cat="${cat}" onclick="filtrar('${cat}',this)">${cat}</button>`;
+  });
+
+  renderHome();
+}
+
+// Handler de upload local do JSON
+function importarJSONLocal(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      const data = JSON.parse(e.target.result);
+      processarJSON(data);
+    } catch (err) {
+      alert("Erro ao ler o arquivo JSON. Certifique-se de que é um JSON válido.");
+    }
+  };
+  reader.readAsText(file);
+}
+
+/* ── CARREGAMENTO AUTOMÁTICO (PADRÃO ASYNC/AWAIT) ── */
+async function carregarDadosAutomaticamente() {
+  const lista = document.getElementById("lista");
+  
+  try {
+    // 1. Feedback visual enquanto realiza o fetch do arquivo
+    if (lista) {
+      lista.innerHTML = `
+        <div style="text-align:center; padding:50px; color:var(--cinza); font-size:14px;">
+          <span class="spin-sm" style="display:inline-block; margin-bottom:10px;"></span><br>
+          Detectando e carregando <code>resultado_artigos.json</code> automaticamente...
+        </div>`;
+    }
+
+    // 2. Fetch dos dados locais
+    const res = await fetch("resultado_artigos.json");
+    if (!res.ok) {
+      throw new Error(`HTTP ${res.status} (${res.statusText})`);
+    }
+
+    const data = await res.json();
+    
+    // 3. Processamento bem-sucedido
+    processarJSON(data);
+    console.log("✔ resultado_artigos.json detectado e carregado com sucesso.");
+    
+  } catch (error) {
+    console.warn("Autodetecção desativada ou arquivo não encontrado localmente:", error.message);
+    
+    // 4. Fallback amigável de UI se o arquivo local não for encontrado (ex: sem live server ou s/ arquivo na pasta)
+    if (lista) {
+      lista.innerHTML = `
+        <div style="text-align:center; padding:50px; color:var(--cinza); font-size:14px;">
+          Nenhum artigo detectado automaticamente na pasta raiz.<br>
+          Clique no botão <b>"Importar JSON"</b> no topo para carregar o arquivo <code>resultado_artigos.json</code>.
+        </div>`;
+    }
+  }
+}
+
+// Inicializa a tentativa de busca automática quando o DOM estiver pronto
+window.addEventListener("DOMContentLoaded", carregarDadosAutomaticamente);
+
+
+/* ── NAV / SIDEBAR ── */
+function setNav(qual){
+  document.getElementById("nav-home").classList.toggle("ativo", qual==="home");
+  document.getElementById("nav-extract").classList.toggle("ativo", qual==="extract");
+}
+function toggleSidebar(){ document.body.classList.toggle("collapsed"); }
+function irExtracao(){
+  if(DOCS.length === 0) return;
+  let alvo = docAtual;
+  if(alvo === null || !extraidos.has(alvo)){
+    alvo = [...extraidos][0];
+    if(alvo === undefined) alvo = 0;
+  }
+  abrirDoc(alvo);
+}
+function mudarPagina(delta){
+  if(docAtual === null) return;
+  const d = DOCS[docAtual];
+  const nova = paginaAtual + delta;
+  if(nova < 1 || nova > d.paginas) return;
+  paginaAtual = nova;
+  renderPDF(d, paginaAtual);
+  if(paginaAtual === 1){ ligarHover(); }
+  atualizarPagLabel();
+  document.getElementById("pdf-pane").scrollTop = 0;
+}
+function atualizarPagLabel(){
+  const d = DOCS[docAtual];
+  document.getElementById("ex-page").textContent = paginaAtual + " de " + d.paginas;
+  document.getElementById("pg-prev").disabled = (paginaAtual === 1);
+  document.getElementById("pg-next").disabled = (paginaAtual === d.paginas);
+}
+
+/* ── HOME (lista) ── */
+const ICO_PDF = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>';
+const ICO_APROV = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>';
+const ICO_EXTR = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 13l2 2 4-4"/></svg>';
+const ICO_QDR = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>';
+
+function renderHome(){
+  document.getElementById("badge-total").textContent = DOCS.length;
+  document.getElementById("badge-ext").textContent = extraidos.size;
+  document.getElementById("badge-vet").textContent = vetorizados.size;
+
+  const lista = document.getElementById("lista");
+  lista.innerHTML = "";
+  
+  if (DOCS.length === 0) {
+    lista.innerHTML = `<div style="text-align:center; padding:50px; color:var(--cinza); font-size:14px;">Nenhum artigo carregado. Clique no botão <b>"Importar JSON"</b> no topo para carregar o arquivo <code>resultado_artigos.json</code>.</div>`;
+    return;
+  }
+
+  DOCS.forEach((d,i)=>{
+    if(filtroCat !== "todas" && d.meta.categoria !== filtroCat) return;
+    const ext = extraidos.has(i), vet = vetorizados.has(i), sel = selecionados.has(i);
+    const m = d.meta;
+    const row = document.createElement("div");
+    row.className = "linha" + (sel ? " sel":"");
+    row.dataset.id = i;
+    row.dataset.cat = m.categoria;
+    row.innerHTML = `
+      <div class="linha-esq">
+        <input type="checkbox" ${sel?"checked":""} onchange="toggleSel(${i},this)">
+        <div class="linha-ico">${ICO_PDF}</div>
+      </div>
+      <div class="linha-info">
+        <div class="linha-tit">${m.titulo}</div>
+        <div class="linha-meta">
+          ${m.autores.split(",").slice(0,2).join(",")} et al. · ${m.ano} · ${m.periodico}
+          &nbsp;·&nbsp; DOI: <code>${m.doi}</code> &nbsp;·&nbsp; <span class="cat">${m.categoria}</span> &nbsp;·&nbsp; ${m.tipo}
+        </div>
+        <div class="linha-descoberto ${ext?"on":""}" id="desc-${i}">
+          Parser: <b>${d.paginas}</b> páginas · <b>${d.tabelas}</b> tabelas · <b>${d.imagens}</b> imagens · <b>${d.graficos}</b> gráficos · <b>${d.chunks}</b> chunks
+        </div>
+      </div>
+      <div class="stages" id="stages-${i}">
+        <div class="stg s1 on"><div class="ico">${ICO_APROV}</div><div class="txt">Aprovado<br>Squad 1</div></div>
+        <span class="stg-seta">›</span>
+        <div class="stg s2 ${ext?"on":""}"><div class="ico">${ICO_EXTR}</div><div class="txt">Extraído<br>parser</div></div>
+        <span class="stg-seta">›</span>
+        <div class="stg s3 ${vet?"on":""}"><div class="ico">${ICO_QDR}</div><div class="txt">Vetorizado<br>Qdrant</div></div>
+      </div>
+      <div class="linha-acao">
+        <button class="btn-abrir" ${ext?"":"disabled"} onclick="abrirDoc(${i})" title="${ext?"Abrir extração":"Analise primeiro"}">
+          Abrir
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>`;
+    lista.appendChild(row);
+  });
+  atualizarSelInfo();
+}
+
+/* ── FILTRO ── */
+function filtrar(cat, btn){
+  filtroCat = cat;
+  document.querySelectorAll(".filtro").forEach(b=> b.classList.toggle("ativo", b===btn));
+  renderHome();
+}
+
+/* ── SELEÇÃO ── */
+function toggleSel(i, el){
+  if(el.checked) selecionados.add(i); else selecionados.delete(i);
+  const row = document.querySelector(`.linha[data-id="${i}"]`);
+  if(row) row.classList.toggle("sel", el.checked);
+  atualizarSelInfo();
+}
+function selecionarTodos(el){
+  DOCS.forEach((d,i)=>{
+    if(filtroCat !== "todas" && d.meta.categoria !== filtroCat) return;
+    if(el.checked) selecionados.add(i); else selecionados.delete(i);
+  });
+  renderHome();
+}
+function atualizarSelInfo(){
+  const n = selecionados.size;
+  document.getElementById("sel-info").textContent = n===0 ? "Nenhum selecionado" : (n===1 ? "1 selecionado" : n+" selecionados");
+  document.getElementById("btn-parser").disabled = (n===0 || parserRodando);
+}
+
+/* ── PARSER ── */
+async function analisarSelecionados(){
+  if(parserRodando || selecionados.size===0) return;
+  parserRodando = true;
+  const btn = document.getElementById("btn-parser");
+  btn.disabled = true;
+  const alvos = [...selecionados];
+  for(const i of alvos){
+    if(extraidos.has(i)){ selecionados.delete(i); continue; }
+    await analisarUm(i);
+    extraidos.add(i);
+    selecionados.delete(i);
+    document.getElementById("badge-ext").textContent = extraidos.size;
+  }
+  parserRodando = false;
+  renderHome();
+}
+function analisarUm(i){
+  return new Promise(resolve=>{
+    const stages = document.getElementById("stages-"+i);
+    const row = document.querySelector(`.linha[data-id="${i}"]`);
+    if(row){ row.classList.add("analisando"); row.classList.remove("sel"); }
+    const s2 = stages ? stages.querySelector(".s2") : null;
+    if(s2){ s2.classList.add("loading"); s2.querySelector(".ico").innerHTML = '<span class="spin-sm"></span>'; }
+    setTimeout(()=>{
+      if(s2){ s2.classList.remove("loading"); s2.classList.add("on"); s2.querySelector(".ico").innerHTML = ICO_EXTR; }
+      const desc = document.getElementById("desc-"+i);
+      if(desc) desc.classList.add("on");
+      const chk = row ? row.querySelector('input[type=checkbox]') : null;
+      if(chk) chk.checked = false;
+      const abrir = row ? row.querySelector(".btn-abrir") : null;
+      if(abrir) abrir.disabled = false;
+      if(row) row.classList.remove("analisando");
+      resolve();
+    }, 800 + Math.random()*500);
+  });
+}
+
+function irHome(){
+  document.getElementById("view-home").style.display = "block";
+  document.getElementById("view-extract").style.display = "none";
+  document.getElementById("topbar-tit").textContent = "Home";
+  setNav("home");
+  renderHome();
+}
+
+/* ── ABRIR EXTRAÇÃO ── */
+function abrirDoc(i){
+  docAtual = i;
+  extraidos.add(i);
+  const d = DOCS[i];
+  document.getElementById("view-home").style.display = "none";
+  document.getElementById("view-extract").style.display = "flex";
+  document.getElementById("topbar-tit").textContent = "Extração";
+  document.getElementById("ex-filename").textContent = d.nome;
+  setNav("extract");
+
+  paginaAtual = 1;
+  renderPDF(d, 1);
+  renderMD(d);
+  renderMeta(d);
+  mostrarTab("md");
+  ligarHover();
+  atualizarPagLabel();
+  resetVetFoot(i);
+  document.getElementById("pdf-pane").scrollTop = 0;
+  document.getElementById("res-md").scrollTop = 0;
+}
+
+/* — PDF — */
+function renderPDF(d, pagina){
+  pagina = pagina || 1;
+  const page = document.getElementById("pdf-page");
+  page.innerHTML = "";
+  if(pagina !== 1){ renderPaginaPlaceholder(page, d, pagina); return; }
+  d.blocks.forEach((b,idx)=>{
+    const el = document.createElement("div");
+    el.className = "doc-block";
+    el.dataset.id = idx;
+    let inner = "";
+    if(b.type==="head")        inner = `<div class="doc-head">${b.text}</div>`;
+    else if(b.type==="title")  inner = `<div class="doc-title">${b.text}</div>`;
+    else if(b.type==="authors")inner = `<div class="doc-authors">${b.text}</div>`;
+    else if(b.type==="affil")  inner = `<div class="doc-affil">${b.text}</div>`;
+    else if(b.type==="meta")   inner = `<div class="doc-meta">${b.text}</div>`;
+    else if(b.type==="h2")     inner = `<div class="doc-h2">${b.text}</div>`;
+    else if(b.type==="p")      inner = `<div class="doc-p">${b.text}</div>`;
+    else if(b.type==="kw")     inner = `<div class="doc-kw"><b>Keywords:</b> ${b.text.replace(/^Keywords:\s*/,"")}</div>`;
+    else if(b.type==="table")  inner = renderDocTable(b);
+    else if(b.type==="figure") inner = `<div class="doc-figure"><div class="ph">[ ${b.figtype} ]</div><div class="cap">${b.caption}</div></div>`;
+    el.innerHTML = `<span class="tagbadge">${TAGS[b.type]}</span>` + inner;
+    page.appendChild(el);
+  });
+}
+function renderPaginaPlaceholder(page, d, pagina){
+  const linhas = (n)=> Array.from({length:n}).map(()=>{
+    const w = 78 + Math.floor(Math.random()*20);
+    return `<div style="height:8px;border-radius:4px;background:#eceef1;margin:9px 0;width:${w}%"></div>`;
+  }).join("");
+  let extra = "";
+  if(pagina % 3 === 0){
+    extra = `<div class="doc-figure" style="margin:16px 0"><div class="ph">[ conteúdo visual ]</div><div class="cap">Figura/tabela detectada na página ${pagina}</div></div>`;
+  }
+  page.innerHTML = `
+    <div style="display:flex;justify-content:space-between;font-size:10px;color:#aaa;font-style:italic;margin-bottom:14px">
+      <span>${d.meta.periodico}</span><span>página ${pagina} de ${d.paginas}</span>
+    </div>
+    <div class="doc-h2" style="margin-bottom:10px">${pagina===d.paginas?"References":"Continuação"}</div>
+    ${linhas(6)}${extra}${linhas(9)}
+    <div style="text-align:center;color:#c3c7cc;font-size:11px;margin-top:22px">— página ${pagina} —</div>`;
+}
+function renderDocTable(b){
+  let h = `<div class="doc-meta" style="text-align:left;font-weight:700;margin-bottom:4px">${b.caption}</div><table class="doc-table"><tr>`;
+  b.headers.forEach(x=> h += `<th>${x}</th>`); h += "</tr>";
+  b.rows.forEach(r=>{ h += "<tr>"; r.forEach(c=> h += `<td>${c}</td>`); h += "</tr>"; });
+  return h + "</table>";
+}
+
+/* — Markdown — */
+function renderMD(d){
+  const box = document.getElementById("res-md");
+  box.innerHTML = "";
+  d.blocks.forEach((b,idx)=>{
+    const el = document.createElement("div");
+    el.className = "md-block";
+    el.dataset.id = idx;
+    el.innerHTML = `<span class="lbl">${TAGS[b.type]}<span class="dica">✎ 2× clique para editar</span></span>`
+                 + `<div class="md-content">${mdDe(b)}</div>`;
+    box.appendChild(el);
+    ativarEdicao(el);
+  });
+}
+
+/* ── EDIÇÃO MANUAL ── */
+function ativarEdicao(el){
+  const cont = el.querySelector(".md-content");
+  el.addEventListener("dblclick", ()=>{
+    if(el.classList.contains("editando")) return;
+    el.classList.add("editando");
+    cont.setAttribute("contenteditable","true");
+    cont.focus();
+    const sel = window.getSelection(); const range = document.createRange();
+    range.selectNodeContents(cont); sel.removeAllRanges(); sel.addRange(range);
+  });
+  const sair = ()=>{
+    el.classList.remove("editando");
+    cont.removeAttribute("contenteditable");
+    DOCS[docAtual].blocks[el.dataset.id]._editado = cont.textContent;
+  };
+  cont.addEventListener("blur", sair);
+  cont.addEventListener("keydown", (e)=>{
+    if(e.key==="Escape"){ e.preventDefault(); cont.blur(); }
+    if(e.key==="Enter" && (e.ctrlKey||e.metaKey)){ e.preventDefault(); cont.blur(); }
+  });
+}
+function tok(s){ return `<span class="md-tok">${s}</span>`; }
+function mdDe(b){
+  if(b.type==="title")   return tok("# ") + esc(b.text);
+  if(b.type==="h2")      return tok("## ") + esc(b.text);
+  if(b.type==="authors") return tok("**") + esc(b.text) + tok("**");
+  if(b.type==="affil")   return tok("_") + esc(b.text) + tok("_");
+  if(b.type==="head" || b.type==="meta") return tok("> ") + esc(b.text);
+  if(b.type==="kw")      return tok("**Keywords:** ") + esc(b.text.replace(/^Keywords:\s*/,""));
+  if(b.type==="figure")  return tok("![") + esc(b.caption) + tok("](") + "figura-" + slug(b.caption) + ".png" + tok(")");
+  if(b.type==="table"){
+    let m = tok("**") + esc(b.caption) + tok("**") + "\n";
+    m += "| " + b.headers.join(" | ") + " |\n";
+    m += "| " + b.headers.map(()=> "---").join(" | ") + " |\n";
+    b.rows.forEach(r=> m += "| " + r.join(" | ") + " |\n");
+    return m.trim();
+  }
+  return esc(b.text);
+}
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function slug(s){ return s.toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,20).replace(/-$/,""); }
+
+/* — Metadados — */
+function renderMeta(d){
+  const m = d.meta;
+  const box = document.getElementById("res-meta");
+  box.innerHTML = `
+    <div class="meta-grid">
+      <span class="k">Título</span><span class="v" style="font-weight:700">${m.titulo}</span>
+      <span class="k">Autores</span><span class="v">${m.autores}</span>
+      <span class="k">Ano</span><span class="v">${m.ano}</span>
+      <span class="k">Periódico</span><span class="v">${m.periodico} · vol. ${m.volume} · p. ${m.paginas_ref}</span>
+      <span class="k">Editora</span><span class="v">${m.editora}</span>
+      <span class="k">Tipo</span><span class="v">${m.tipo}</span>
+      <span class="k">DOI</span><span class="v"><code>${m.doi}</code></span>
+      <span class="k">Categoria</span><span class="v"><span class="cat">${m.categoria}</span></span>
+      <span class="k">Palavras-chave</span><span class="v"><span class="kw-wrap">${m.palavras.map(k=>`<span class="kw">${k}</span>`).join("")}</span></span>
+    </div>
+    <hr class="meta-sep">
+    <div class="k" style="color:var(--cinza);font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin-bottom:6px">Resultado da extração</div>
+    <div class="meta-stats">
+      <div class="meta-stat"><b>${d.paginas}</b><span>Páginas</span></div>
+      <div class="meta-stat"><b>${d.tabelas}</b><span>Tabelas</span></div>
+      <div class="meta-stat"><b>${d.imagens}</b><span>Imagens</span></div>
+      <div class="meta-stat"><b>${d.graficos}</b><span>Gráficos</span></div>
+      <div class="meta-stat"><b>${d.chunks}</b><span>Chunks</span></div>
+    </div>`;
+}
+
+function mostrarTab(qual){
+  document.getElementById("tab-md").classList.toggle("ativo", qual==="md");
+  document.getElementById("tab-meta").classList.toggle("ativo", qual==="meta");
+  document.getElementById("res-md").style.display = qual==="md" ? "block":"none";
+  document.getElementById("res-meta").style.display = qual==="meta" ? "block":"none";
+}
+
+/* ── HOVER SINCRONIZADO (MD ↔ PDF) ── */
+let _hoverBound = false;
+function ligarHover(){
+  if(_hoverBound) return;
+  _hoverBound = true;
+  const pares = (id)=>[document.querySelector(`.md-block[data-id="${id}"]`),
+                       document.querySelector(`.doc-block[data-id="${id}"]`)];
+  function marcar(el, on, rolar){
+    const bloco = el.closest(".md-block, .doc-block");
+    if(!bloco || bloco.dataset.id === undefined) return;
+    if(bloco.classList.contains("editando")) return;
+    const [md, doc] = pares(bloco.dataset.id);
+    if(md) md.classList.toggle("hl", on);
+    if(doc){ doc.classList.toggle("hl", on); if(on && rolar) scrollPdfPara(doc); }
+  }
+  document.getElementById("res-md").addEventListener("mouseover", e=> marcar(e.target, true, true));
+  document.getElementById("res-md").addEventListener("mouseout",  e=> marcar(e.target, false));
+  document.getElementById("pdf-pane").addEventListener("mouseover", e=> marcar(e.target, true, false));
+  document.getElementById("pdf-pane").addEventListener("mouseout",  e=> marcar(e.target, false));
+}
+function scrollPdfPara(bloco){
+  const pane = document.getElementById("pdf-pane");
+  const page = document.getElementById("pdf-page");
+  const alvo = page.offsetTop + bloco.offsetTop - pane.clientHeight/2 + bloco.clientHeight/2;
+  pane.scrollTo({ top: Math.max(0, alvo), behavior:"smooth" });
+}
+
+/* ── VETORIZAÇÃO ── */
+function resetVetFoot(i){
+  const btn = document.getElementById("btn-vet");
+  const live = document.getElementById("vet-live");
+  const ok = document.getElementById("vet-ok");
+  btn.classList.remove("rodando"); btn.disabled = false;
+  btn.style.display = "flex";
+  live.innerHTML = ""; live.style.display = "flex";
+  ok.style.display = "none";
+  if(vetorizados.has(i)){
+    btn.style.display = "none";
+    ok.style.display = "flex";
+    document.getElementById("vet-ok-n").textContent = DOCS[i].chunks + DOCS[i].imagens;
+  }
+}
+function vetorizar(){
+  const d = DOCS[docAtual];
+  const total = d.chunks + d.imagens;
+  const btn = document.getElementById("btn-vet");
+  const live = document.getElementById("vet-live");
+  btn.disabled = true; btn.classList.add("rodando");
+  btn.innerHTML = '<span class="spinner"></span> Vetorizando...';
+  live.innerHTML = `<span>Enviando ao Qdrant</span> <b id="live-n">0</b> <span>/ ${total} pontos</span>`;
+
+  const alvo = live.querySelector("#live-n");
+  const t0 = performance.now(), dur = 2000;
+  const timer = setInterval(()=>{
+    const k = Math.min(1,(performance.now()-t0)/dur);
+    alvo.textContent = Math.round(total*k);
+    if(k>=1){
+      clearInterval(timer);
+      vetorizados.add(docAtual);
+      pontosSessao += total;
+      document.getElementById("uso-txt").textContent = pontosSessao + " pontos enviados nesta sessão";
+      document.querySelector(".sb-plan .barra span").style.width = Math.min(100, pontosSessao/8) + "%";
+      btn.style.display = "none"; btn.innerHTML = "";
+      live.style.display = "none";
+      const ok = document.getElementById("vet-ok");
+      ok.style.display = "flex";
+      document.getElementById("vet-ok-n").textContent = total;
+    }
+  }, 40);
+}
+
+irHome();
+</script>
+</body>
+</html>
